@@ -75,3 +75,17 @@ Tell us what is slowing your team down. We'll help identify a practical AI oppor
 
 👉 **Visit us:** https://aivoicesys.com
 🏆 Featured on Product Hunt: https://www.producthunt.com/products/ai-voice-sys
+
+
+---
+
+### Free Calculators
+
+- [Missed Call Cost Calculator](https://aivoicesys.com/missed-call-cost-calculator/) — estimate what missed calls cost your business.
+- [AI Receptionist ROI Calculator](https://aivoicesys.com/ai-receptionist-roi-calculator/) — estimate the return on an AI receptionist.
+
+### Pricing and Contact
+
+Plans: Starter $249/mo + $497 setup, Growth $449/mo + $997 setup, Scale $749/mo + $1,997 setup (3-month minimum). Go-live in 7-10 business days. Details: https://aivoicesys.com/pricing/
+
+Contact: support@aivoicesys.com · Website: https://aivoicesys.com
